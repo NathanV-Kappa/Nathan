@@ -1,3 +1,17 @@
+# CS 370 Module Eight Journal
+
+## What I Did on This Project
+I was given two Python classes (`TreasureMaze.py` and `GameExperience.py`) plus a Jupyter notebook skeleton. The environment class handled the 8x8 maze, movement rules, rewards, and basic visualization. The experience class handled storing and sampling transitions for replay. I did not modify either of those files.
+
+I wrote the deep Q-learning training loop myself. That included the epsilon-greedy action selection (with valid-action masking), experience replay integration, target network updates, win-rate tracking, and early stopping. I also added a small custom visualization function in the notebook so the final maze plot clearly showed the path the agent took to the treasure. After training, the agent consistently reached the treasure from the top-left corner.
+
+## Connecting This Work to Computer Science
+Computer scientists design systems that turn messy real-world problems into reliable, automated solutions. In this case the problem was pathfinding under uncertainty and delayed rewards. Building an agent that learns a policy instead of hard-coding a route shows one way computer science creates tools that can adapt when the exact path isn’t known ahead of time. That matters because many practical systems (routing, recommendation, robotics, game AI) face similar incomplete-information challenges.
+
+When I approach a problem as a computer scientist I start by clarifying the goal and the constraints, then break the work into smaller pieces I can test. Here that meant understanding the given environment API first, then implementing and debugging the learning loop, then verifying the agent actually reached the treasure. I also pay attention to failure modes, such as the agent getting stuck in a loop, and adjust the training process rather than only the final output.
+
+My ethical responsibilities include making sure the system does what it claims and that its behavior is understandable enough for someone else to review. In this project that meant documenting the training approach, keeping the provided environment code untouched so results stayed reproducible, and confirming the agent solved the stated task before submission. More broadly, I need to consider how an automated decision-making system could affect users if the rewards or constraints were set poorly, and to be transparent about what the system can and cannot reliably do.
+
 # CS 360 Module Eight Journal
 
 ## Requirements and Goals
